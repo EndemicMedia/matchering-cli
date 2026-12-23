@@ -1,5 +1,3 @@
-[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://t.me/tribute/app?startapp=de85)
-
 # Matchering CLI
 
 ### Simple Matchering 2.0 Command Line Application
@@ -98,13 +96,9 @@ optional arguments:
 
 ### Visit **[Matchering main repo][matchering]** to learn more about it!
 
-## A Coffee
+---
 
-If our script saved your time or money, you may:
-
-[![Buy Me A Coffee](https://www.buymeacoffee.com/assets/img/custom_images/orange_img.png)](https://t.me/tribute/app?startapp=de85)
-
-**Thank you!**
+[Support Matchering on Tribute](https://web.tribute.tg/d/e85)
 
 [matchering]: https://github.com/sergree/matchering
 [anaconda]: https://www.anaconda.com/products/individual#Downloads
